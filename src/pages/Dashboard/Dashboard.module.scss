@@ -1,0 +1,150 @@
+.dashboard {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+
+    h2 {
+      color: #2575fc;
+    }
+
+    .logoutBtn {
+      padding: 8px 12px;
+      border: none;
+      border-radius: 6px;
+      background: #b71c1c;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+      &:hover {
+        background: #930f0f;
+      }
+    }
+  }
+
+  .newPost {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+
+    input, select {
+      flex: 1;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: none;
+      background: #2575fc;
+      color: white;
+      cursor: pointer;
+      transition: background 0.3s;
+      &:hover {
+        background: #1a53c0;
+      }
+    }
+  }
+
+  .posts {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    .postCard {
+      background: #f5f7fa;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+
+      .postHeader {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 10px;
+
+        h4 {
+          margin: 0;
+        }
+
+        .categoryList {
+          list-style: none;
+          padding: 0;
+          margin: 0;
+
+          li {
+            display: inline-block;
+            background: #2575fc;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 6px;
+            font-size: 12px;
+            margin-left: 5px;
+          }
+        }
+      }
+
+      .postActions {
+        display: flex;
+        gap: 10px;
+        margin-top: 10px;
+
+        button {
+          padding: 5px 8px;
+          border-radius: 6px;
+          border: none;
+          cursor: pointer;
+          background: #fff;
+          box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+          transition: background 0.3s;
+          &:hover {
+            background: #eee;
+          }
+        }
+      }
+
+      .comments {
+        margin-top: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+
+        .comment {
+          background: #e0e0e0;
+          padding: 4px 8px;
+          border-radius: 6px;
+          font-size: 14px;
+        }
+
+        input {
+          padding: 6px;
+          border-radius: 6px;
+          border: 1px solid #ccc;
+        }
+
+        button {
+          align-self: flex-end;
+          padding: 6px 10px;
+          border-radius: 6px;
+          border: none;
+          background: #2575fc;
+          color: white;
+          cursor: pointer;
+          transition: background 0.3s;
+          &:hover {
+            background: #1a53c0;
+          }
+        }
+      }
+    }
+  }
+}

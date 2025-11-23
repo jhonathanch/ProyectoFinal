@@ -1,0 +1,28 @@
+.navbar {
+  width: 100%;
+  background: var(--primary);
+  padding: 10px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.12);
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 16px;
+
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.link {
+  color: white;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: 0.2s;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}

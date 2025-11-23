@@ -1,0 +1,20 @@
+.panel {
+  width: 100%;
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #EEF0F6;
+}
+
+.header {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 22px;
+}
+
+.posts {
+  display: grid;
+  gap: 20px;
+}

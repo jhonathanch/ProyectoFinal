@@ -1,0 +1,33 @@
+.card {
+  background: white;
+  border-radius: var(--radius);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid #eef0f6;
+  transition: 0.25s;
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+  }
+}
+
+.icon {
+  font-size: 32px;
+  margin-bottom: 14px;
+  color: var(--primary);
+}
+
+.title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 10px;
+}
+
+.desc {
+  color: var(--text-light);
+  line-height: 1.55;
+  font-size: 1rem;
+}
